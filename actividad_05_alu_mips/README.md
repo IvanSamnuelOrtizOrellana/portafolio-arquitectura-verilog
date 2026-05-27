@@ -1,10 +1,16 @@
-# Actividad 05: Unidad Aritmético Lógica (ALU) - MIPS
+# Actividad: ALU MIPS 32 bits
 
 ## Descripción
-Diseño modular de una ALU de 32 bits basada en el conjunto de instrucciones de la arquitectura MIPS. Capaz de realizar operaciones aritméticas (suma, resta) y lógicas (AND, OR, SLT) mediante un multiplexor.
+Diseño modular de una Unidad Aritmético Lógica (ALU) de 32 bits basada en la arquitectura MIPS.
 
 ## Temas aplicados
-- Operaciones en paralelo de 32 bits
-- Lógica combinacional y multiplexación (Mux 5 a 1)
-- Operación Set on Less Than (SLT)
-- Modularidad de hardware
+- multiplexores
+- operaciones aritmeticas de 32 bits
+- operaciones logicas
+- instruccion SLT
+
+## Compilación
+iverilog -o sim_alu ALUMIPS_tb.v ALUMIPS.v mux5a1.v Sum_32b.v Res_32b.v AND_32b.v OR_32b.v SLT_32bit.v
+
+## Ejecución
+vvp sim_alu
